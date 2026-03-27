@@ -26,6 +26,7 @@
                     <!-- Buscador solo en mode desktop, centrat amb mx-auto -->
                     <div class="d-none d-lg-flex flex-grow-1 justify-content-center px-3">
                         <form class="d-flex w-100" style="max-width:400px;" role="search">
+                            <label for="searchInput" class="my-auto me-2">Cercador</label>
                             <div class="input-group w-100">
                                 <button class="btn btn-outline-dark dropdown-toggle" type="button" data-bs-toggle="dropdown">Categoria</button>
                                 <ul class="dropdown-menu">
@@ -36,7 +37,7 @@
                                     <li><a class="dropdown-item" href="#">Electrodomèstics</a></li>
                                     <li><a class="dropdown-item" href="#">Accessoris</a></li>
                                 </ul>
-                                <input type="text" class="form-control" placeholder="Buscar...">
+                                <input type="text" class="form-control" id="searchInput" placeholder="Buscar...">
                             </div>
                         </form>
                     </div>
@@ -61,6 +62,8 @@
                 <!-- FILA INFERIOR (sol en mòbil) -->
                 <div class="w-100 mt-2 d-lg-none pt-1 px-2 pb-3">
                     <form class="d-flex w-100" role="search">
+                        
+                        <label for="searchInput2" class="my-auto me-2">Cercador</label>
                         <div class="input-group w-100">
                             <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">Categoria</button>
                             <ul class="dropdown-menu">
@@ -70,7 +73,7 @@
                                 <li><a class="dropdown-item" href="#">Smartphones</a></li>
                                 <li><a class="dropdown-item" href="#">Electrodomèstics</a></li>
                             </ul>
-                            <input type="text" class="form-control" placeholder="Buscar...">
+                            <input type="text" id="searchInput2" class="form-control" placeholder="Buscar...">
                         </div>
                     </form>
                 </div>
